@@ -1,2 +1,1 @@
-***
-The LightSpeed internship project documentation wiki by the [LightSpeed team](https://lightspeedwp.agency).
+The 2025 documentation wiki for LightSpeed's internship programme project, docs created by the [LightSpeed team](https://lightspeedwp.agency).
