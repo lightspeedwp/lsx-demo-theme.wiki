@@ -1,1 +1,1 @@
-The 2025 documentation wiki for LightSpeed's internship programme project, docs created by the [LightSpeed team](https://lightspeedwp.agency).
+The 2025 documentation wiki for [LightSpeed](https://lightspeedwp.agency)'s internship programme project, docs authored by the [Ash Shaw](https://github.com/ashleyshaw).
